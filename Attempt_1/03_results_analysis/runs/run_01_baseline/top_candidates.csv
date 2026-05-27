@@ -1,0 +1,2 @@
+design_name,binder_plddt,i_ptm,pae_interaction,binder_length,interface_sasa,passes_plddt,passes_iptm,passes_pae,passes_all,composite_score
+design_010,81.42560043585965,0.5615920919736027,8.985055342570043,96,1003.2025548553372,True,True,True,True,0.677805673963163

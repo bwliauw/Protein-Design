@@ -1,0 +1,12 @@
+{
+    "design_path": "/content/drive/My Drive/Code/Protein Design/01.5_bindcraft_output/PD1",
+    "binder_name": "PD1",
+    "starting_pdb": "/content/drive/My Drive/Code/Protein Design/01_target_preparation/PD1/4ZQK.pdb",
+    "chains": "A",
+    "target_hotspot_residues": "A18,A19,A20,A23,A26,A54,A56,A58,A63,A66,A76,A113,A115,A117,A119,A120,A121,A122,A123,A124,A125,A126",
+    "lengths": [
+        65,
+        100
+    ],
+    "number_of_final_designs": 25
+}

@@ -1,0 +1,54 @@
+{
+  "_comment": "BindCraft parameters for PD-1 minibinder design. Hotspots computed from PDB 4ZQK at 5A cutoff.",
+  "_run_1": "First learning run \u2014 conservative settings",
+  "target_pdb": "/content/pd1_chain_A.pdb",
+  "hotspot_res": "A18,A19,A20,A23,A26,A54,A56,A58,A63,A66,A76,A113,A115,A117,A119,A120,A121,A122,A123,A124,A125,A126",
+  "binder_length": "65-100",
+  "num_designs": 10,
+  "num_seqs": 8,
+  "pLDDT_threshold": 80,
+  "iPTM_threshold": 0.55,
+  "PAE_threshold": 10,
+  "noise_scale": 1.0,
+  "sampling_temp": 0.1,
+  "_hotspot_regions": {
+    "N_terminal_strand": [
+      "A18",
+      "A19",
+      "A20",
+      "A23",
+      "A26"
+    ],
+    "loop_beta_region": [
+      "A54",
+      "A56",
+      "A58",
+      "A63",
+      "A66",
+      "A76"
+    ],
+    "C_terminal_loop": [
+      "A113",
+      "A115",
+      "A117",
+      "A119",
+      "A120",
+      "A121",
+      "A122",
+      "A123",
+      "A124",
+      "A125",
+      "A126"
+    ]
+  },
+  "_iteration_guide": {
+    "run_2_focused_hotspots": "Use only the C-terminal loop: A113,A115,A117,A119,A120,A121,A122,A123,A124,A125,A126",
+    "run_3_shorter_binder": "binder_length: 50-70 \u2014 smaller, potentially better binding",
+    "run_4_longer_binder": "binder_length: 100-130 \u2014 more interface area, higher pass rate",
+    "run_5_more_diversity": "sampling_temp: 0.3 \u2014 more sequence diversity from ProteinMPNN"
+  },
+  "_run": "run_02_focused_hotspot",
+  "_date": "2026-04-22",
+  "_copied_from": "run_01_baseline",
+  "_note": "Edit the parameters below before running Colab"
+}

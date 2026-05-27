@@ -1,0 +1,31 @@
+# PD-1 hotspot residues at the PD-1:PD-L1 interface
+# PDB: 4ZQK | PD-1 chain: A | PD-L1 chain: B
+# Contact cutoff: 5.0 Angstroms
+# Total hotspots found: 22
+
+# Full list (chain, residue number, amino acid):
+A18  (ALA)
+A19  (PHE)
+A20  (THR)
+A23  (VAL)
+A26  (ASP)
+A54  (ILE)
+A56  (TYR)
+A58  (GLU)
+A63  (ASN)
+A66  (GLN)
+A76  (VAL)
+A113  (ARG)
+A115  (MET)
+A117  (SER)
+A119  (GLY)
+A120  (GLY)
+A121  (ALA)
+A122  (ASP)
+A123  (TYR)
+A124  (LYS)
+A125  (ARG)
+A126  (ILE)
+
+# BindCraft-formatted string (paste into hotspot_res field):
+A18,A19,A20,A23,A26,A54,A56,A58,A63,A66,A76,A113,A115,A117,A119,A120,A121,A122,A123,A124,A125,A126
